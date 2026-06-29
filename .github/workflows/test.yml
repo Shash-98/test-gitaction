@@ -1,0 +1,23 @@
+name: Docker Runner Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+
+    runs-on: self-hosted
+
+    steps:
+
+    - name: Checkout
+      uses: actions/checkout@v4
+
+    - name: Hello
+      run: echo "Hello from my Docker GitHub runner"
+
+    - name: Show Linux
+      run: uname -a
+
+    - name: Show Docker
+      run: docker --version
